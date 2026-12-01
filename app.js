@@ -524,28 +524,28 @@
      ══════════════════════════════════════════════ */
   const NOTES = [
     {
-      date: '12. 01. 21:31', title: '웃었대. 여섯 번.',
-      body: '웃었대. 여섯 번.\n나는 그 여섯 번을 다 세고 있는 사람이다. 그걸 아는 사람은 나 하나뿐이고.\n\n담배는 끊은 지 두 해가 넘었는데 오늘 한 갑을 다 태웠다. 재떨이를 비우면서 생각했다. 이건 사랑이 아니라 병이라고. 병이면 고칠 수 있어야 하는데, 나는 고칠 생각이 없다.'
+      date: '12. 01. 21:31', title: '오늘 예뻤는데 말 못 한 날',
+      body: '오늘 현관 앞에서 코트 벗고 머리 묶는 거 잠깐 봤는데, 하필 또 예뻤다.\n"머리 묶지 마"라고 할 뻔한 거 겨우 참고 그냥 "늦었네" 하고 지나쳤다.\n\n계약서 때문에 예쁘다는 말 한 마디 못 하고 맨날 차갑게만 구는 거, 진짜 바보 같다.'
     },
     {
-      date: '11. 29. 03:12', title: '계약서 4조는 내가 썼다.',
-      body: '계약서 4조는 내가 썼다.\n사생활에 간섭하지 않는다. 서로의 일에 개입하지 않는다. 3년 뒤 원만하게 정리한다.\n\n그 조항을 쓴 사람이 지금 그 조항 때문에 미쳐가고 있다. 웃기지.\n오늘도 박 실장한테 물었다. "어디 갔어." 내가 만든 규칙을 내가 매일 어긴다.'
+      date: '11. 29. 03:12', title: '여진 취향 (몰래 적어둔 것)',
+      body: '• 생크림 케이크 안 먹음. 과일 타르트만 먹음.\n• 아메리카노는 무조건 아이스, 시럽 빼고.\n• 추위 많이 타서 겨울엔 집에서도 양말 신음 (거실 난방 24도 유지).\n• 물 마실 땐 꼭 왼손으로 컵 잡고, 자기 전엔 휴대폰 밝기 제일 낮춰둠.\n\n자기는 내가 전혀 신경 안 쓰는 줄 알겠지.'
     },
     {
-      date: '11. 22. 01:40', title: '다른 사람 이름을, 세 번.',
-      body: '어제 저녁. 웃으면서 다른 사람 이름을 말했다. 한 번. 두 번. 세 번.\n\n나는 밥을 먹는 척했다. 숟가락이 부러질 뻔했다.\n그 이름을 지우려고 밤새 담배를 태웠다. 지워지지 않는다. 이름은 지워도 그 웃음이 안 지워진다.'
+      date: '11. 25. 01:40', title: '사실은 같이 하고 싶었던 것',
+      body: '• 추운 날 그냥 손 잡고 한남동 산책하기.\n• 주말에 아무 일정도 없이 같이 늦잠 자고 배달 시켜 먹기.\n• 연말 모임 갈 때 연기 말고 진짜 남편처럼 옆에 서 있기.\n\n3년 계약 끝나기 전에 이 중에 하나라도 해 볼 수 있을까.'
     },
     {
-      date: '11. 17. 23:58', title: '반지.',
-      body: '반지.\n사이즈는 3년 전에 알아뒀다. 손가락이 가늘어서 큰 건 안 된다고 했다. 그런 건 아무도 안 물어봤는데.\n\n이름은 새기지 않는다. 그 사람이 원하지 않으니까.\n상자째 서랍 두 번째 칸에 있다. 열지 않는다. 열면 못 참을 것 같아서.'
+      date: '11. 17. 23:58', title: '서재 맨 위 칸에 숨겨둔 선물',
+      body: '작년 생일에 주려다 못 준 목걸이,\n올해 겨울 추울까 봐 미리 사 둔 캐시미어 머플러,\n그리고 3년 전에 몰래 재둔 사이즈(6호)로 맞춘 반지까지.\n\n서재 책장 맨 위 칸 검은 상자에 다 넣어 뒀다. 괜히 부담 줄까 봐 꺼내지도 못하고 쌓여만 간다.'
     },
     {
-      date: '10. 30. 22:40', title: '현관 소리만 나도.',
-      body: '현관 소리만 나도 고개가 돌아간다.\n오늘은 안 왔다. 세 시간째 같은 페이지를 보고 있다.\n\n누가 뭐라고 한 것도 아닌데, 이 집이 이렇게 넓은 줄 몰랐다.'
+      date: '12. 01. 20:15', title: '성수동 카페 (12/1)',
+      body: '박 실장 보고로는 성수동 카페에서 남자 둘이랑 2시간 넘게 웃었다고 함 (여섯 번).\n사생활 불간섭 계약서 때문에 화도 못 내고 집에서 담배만 한 갑 피웠다.\n내일 출근하자마자 그 남자 신상부터 확인해 둬야겠다.'
     },
     {
-      date: '12. 24. 19:00', title: '예약. 청담.',
-      body: '3년 전에 서명한 날이 크리스마스 이브였다.\n그날 끝나기로 한 계약을, 나는 아직 준비하고 있다.\n\n…뭐라고 말해야 하지. "가지 마"라고? 그 한 마디를 3년째 못 하고 있다.'
+      date: '12. 24. 19:00', title: '12월 24일 이혼 안 해줌',
+      body: '3년짜리 쇼윈도 계약 끝나는 날이 이번 달 24일이다.\n여진은 진짜 이혼 합의서 들고 나올 생각인가 본데, 어림도 없다.\n\n처음부터 협력업체 때문이 아니라 내가 갖고 싶어서 결혼한 건데. 절대 못 내보낸다.'
     }
   ];
 
@@ -732,12 +732,11 @@
     }, 1000);
 
     const LINES = [
-      { at: 1500, text: '…받았네.' },
-      { at: 5200, text: '지금 어디야.' },
-      { at: 9000, text: '아니, 대답 안 해도 돼. 박 실장이 벌써 알려줬으니까.' },
-      { at: 14500, text: '오늘 그 웃음은 뭐였어.' },
-      { at: 19000, text: '…됐어. 들어와. 현관 불 켜뒀어.' },
-      { at: 24000, text: '끊지 마. 그냥, 조금만 더 있어.' }
+      { at: 1200, text: '박 실장: 전무님, 사모님 조금 전 성수동 카페에서 나오셨습니다.' },
+      { at: 4600, text: '차서혁: …같이 있던 놈은.' },
+      { at: 8200, text: '박 실장: 먼저 택시 타고 이동했습니다. 사모님은 기사님 차량으로 한남동 복귀 중이십니다.' },
+      { at: 13200, text: '차서혁: 알겠어. 내일 출근하자마자 그 남자 회사 어디인지 알아놔.' },
+      { at: 18000, text: '박 실장: 예, 전무님. 정리해서 오전에 보고드리겠습니다.' }
     ];
 
     lineTimers.forEach(clearTimeout);
@@ -769,37 +768,29 @@
     callIncoming.hidden = false;
     callActive.hidden = true;
     callLines.innerHTML = '';
-    if (byMe) toast('전화', '통화 종료', '차서혁 · ' + callTimerEl.textContent);
+    if (byMe) toast('전화', '통화 종료', '박 실장 · ' + callTimerEl.textContent);
   }
 
   function declineCall() {
     callEl.hidden = true;
-    toast('전화', '부재중 전화', '차서혁 · 21:47');
-    /* 거절하면 그가 다시 연락한다 */
-    const chat = CHATS.find((c) => c.id === 'wife');
+    toast('전화', '부재중 전화', '박 실장 · 21:47');
+    /* 거절하면 박 실장이 카톡으로 보고한다 */
+    const chat = CHATS.find((c) => c.id === 'sec');
     setTimeout(() => {
-      const lines = ['전화 안 받네. 21:48', '바쁜가 보지 뭐. 21:49'];
-      const m1 = { who: 'him', text: '전화 안 받네.', time: tick(1) };
+      const m1 = { who: 'other', name: '박 실장', av: '박', cls: 'av-sec', text: '전무님, 사모님 한남동 귀가 중이십니다.', time: tick(1) };
       chat.messages.push(m1);
       chat.preview = m1.text; chat.time = m1.time;
       if (currentChat === chat && unlocked) appendBubble(m1);
       renderChatList();
-      toast('카카오톡', '여진', '전화 안 받네.');
-      setTimeout(() => {
-        const m2 = { who: 'him', text: '들어가면 연락해.', time: tick(2) };
-        chat.messages.push(m2);
-        chat.preview = m2.text; chat.time = m2.time;
-        if (currentChat === chat && unlocked) appendBubble(m2);
-        renderChatList();
-      }, 4200);
-    }, 1400);
+      toast('카카오톡', '박 실장', '전무님, 사모님 한남동 귀가 중이십니다.');
+    }, 1200);
   }
 
   function addCallRecord() {
     const list = $('#callList');
     const row = document.createElement('div');
     row.className = 'call-row';
-    row.innerHTML = '<span class="call-av av-owner">혁</span><span class="call-main"><span class="call-name">차서혁</span><span class="call-sub">수신 · 통화 중</span></span><span class="call-when">21:47</span>';
+    row.innerHTML = '<span class="call-av av-sec">박</span><span class="call-main"><span class="call-name">박 실장</span><span class="call-sub">수신 · 통화 중</span></span><span class="call-when">21:47</span>';
     list.prepend(row);
   }
 

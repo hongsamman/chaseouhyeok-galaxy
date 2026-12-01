@@ -25,9 +25,9 @@
     </p>
     <ul class="intro-list">
       <li><b>카카오톡</b><span>아내와의 3년, 그리고 메시지를 보내면 그가 답한다</span></li>
-      <li><b>비밀 메모</b><span>새벽에만 쓰는 기록</span></li>
+      <li><b>비밀 메모</b><span>유저 관찰·못 한 말들</span></li>
       <li><b>일정</b><span>12월. 계약이 끝나는 달</span></li>
-      <li><b>전화</b><span>걸려온 전화 — 받기, 혹은 거절</span></li>
+      <li><b>전화</b><span>비서실 보고 · 통화 기록</span></li>
     </ul>
     <p class="intro-foot">화면을 위로 밀어 잠금을 해제하세요</p>
   </aside>
@@ -96,7 +96,7 @@
             </div>
             <div class="widget memo" id="memoWidget">
               <div class="w-label">비밀 메모</div>
-              <div class="w-line">웃었대. 여섯 번.</div>
+              <div class="w-line">오늘 예뻤는데 말 못 한 날</div>
               <div class="w-sub">12. 01. 21:31</div>
             </div>
           </div>
@@ -280,10 +280,10 @@
           </header>
           <div class="incoming-card" id="incomingCard">
             <div class="ic-left">
-              <img src="assets/profile.png" alt="차서혁">
+              <span class="call-av av-sec" style="width:42px;height:42px;font-size:15px;">박</span>
               <div>
-                <div class="ic-name">차서혁</div>
-                <div class="ic-sub">수신 전화 · 지금</div>
+                <div class="ic-name">박 실장</div>
+                <div class="ic-sub">수신 전화 · 비서실 보고</div>
               </div>
             </div>
             <div class="ic-actions">
@@ -357,11 +357,11 @@
         <div class="call-incoming" id="callIncoming">
           <div class="call-top">
             <div class="call-label">수신 전화</div>
-            <div class="call-who">차서혁</div>
-            <div class="call-sub">태성그룹 · 휴대전화</div>
+            <div class="call-who">박 실장</div>
+            <div class="call-sub">태성그룹 비서실 · 휴대전화</div>
           </div>
-          <div class="call-photo">
-            <img src="assets/profile.png" alt="차서혁">
+          <div class="call-photo" style="display:grid;place-items:center;background:#1d2b3a;color:#dce8f5;font-size:44px;font-weight:700;">
+            박
             <span class="pulse"></span>
           </div>
           <div class="call-actions">
@@ -382,11 +382,11 @@
 
         <div class="call-active" id="callActive" hidden>
           <div class="call-top">
-            <div class="call-who">차서혁</div>
+            <div class="call-who">박 실장</div>
             <div class="call-timer" id="callTimer">00:00</div>
-            <div class="call-sub">음성 통화 · 한남동</div>
+            <div class="call-sub">음성 통화 · 비서실 보고</div>
           </div>
-          <div class="call-photo small"><img src="assets/profile.png" alt="차서혁"></div>
+          <div class="call-photo small" style="display:grid;place-items:center;background:#1d2b3a;color:#dce8f5;font-size:24px;font-weight:700;">박</div>
           <div class="call-lines" id="callLines"></div>
           <div class="call-active-actions">
             <button class="call-mini" id="callMute" type="button">
