@@ -4,7 +4,7 @@
 #       REPO=계정/저장소 ./deploy.sh
 set -euo pipefail
 
-REPO="${REPO:-hongsamman/chaseohyeok-galaxy}"
+REPO="${REPO:-hongsamman/chaseouhyeok-galaxy}"
 BRANCH="main"
 cd "$(dirname "$0")"
 

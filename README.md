@@ -32,18 +32,21 @@ test/build_standalone.py  단일 파일 빌드 스크립트
 
 ## 배포
 
+**라이브 주소: https://hongsamman.github.io/chaseouhyeok-galaxy/**
+저장소: https://github.com/hongsamman/chaseouhyeok-galaxy (public, `main`, Pages: branch `main` / root)
+
 GitHub Pages 기준:
 
 ```bash
 cd work/chaseohyeok-galaxy
-./deploy.sh                      # 기본값 hongsamman/chaseohyeok-galaxy
+./deploy.sh                      # 기본값 hongsamman/chaseouhyeok-galaxy
 # 저장소 이름을 바꾸려면: REPO=계정/저장소 ./deploy.sh
 ```
 
 `deploy.sh`는 커밋 → 푸시 → Pages 활성화(`main` 브랜치 `/`)까지 시도한다.
-저장소가 아직 없으면 github.com/new 에서 빈 public 저장소를 먼저 만든 뒤 실행한다.
-Pages API가 권한으로 막히면 저장소 Settings → Pages에서 Source를
+Pages API 권한이 없으면 저장소 Settings → Pages에서 Source를
 `Deploy from a branch` / `main` / `/ (root)`로 한 번 지정하면 된다.
+푸시 후 1~2분 안에 자동으로 다시 빌드된다.
 
 ## 수정할 때
 
