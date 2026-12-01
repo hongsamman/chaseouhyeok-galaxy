@@ -161,7 +161,7 @@
       id: 'wife', name: '와이프', av: '♥', cls: 'av-wife', unread: 1, time: '21:44',
       preview: '곧 들어가요.',
       messages: [
-        { div: '2024년 2월 19일 월요일' },
+        { div: '2023년 12월 24일 일요일' },
         { who: 'her', text: '서혁 씨. 계약서 4조 확인했어요.', time: '14:02' },
         { who: 'her', text: '사생활 불간섭. 서로의 일에 간섭하지 않는다. 3년 뒤 원만하게 정리한다.', time: '14:03' },
         { who: 'him', text: '확인했으면 서명해.', time: '14:11' },
