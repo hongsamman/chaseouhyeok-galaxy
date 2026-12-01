@@ -247,19 +247,6 @@
         { who: 'other', name: '장모님', av: '장', cls: 'av-mom', text: '역시 차 서방밖에 없네. 바쁠 텐데 매번 우리 딸이랑 내 생각까지 해 줘서 늘 고맙구려.', time: '16:10' },
         { who: 'him', text: '별말씀을요. 와이프도 어머님 걱정을 많이 하더라고요. 불편하신 데 있으시면 언제든 연락 주세요.', time: '16:12' }
       ]
-    },
-    {
-      id: 'exec', name: '태성 임원진', av: '태', cls: 'av-exec', unread: 0, time: '10:01',
-      preview: '정 상무, 조심하시죠.',
-      messages: [
-        { div: '2026년 12월 1일 화요일' },
-        { who: 'other', name: '김 부회장', av: '김', cls: 'av-exec', text: '전무님, 12월 2일 이사회 자료 확인 부탁드립니다.', time: '09:12' },
-        { who: 'him', text: '확인했습니다. 3분기 손익 주석은 제가 직접 수정해서 올리겠습니다.', time: '09:40' },
-        { who: 'other', name: '정 상무', av: '정', cls: 'av-exec', text: '협력사 유지 건은 사모님 댁 쪽 인사가 도움이 됐습니다. 전무님 결혼 덕을 톡톡히 보는 셈이죠.', time: '09:52' },
-        { who: 'him', text: '업무 채팅에 사적인 이야기는 넣지 마십시오.', time: '09:55' },
-        { who: 'other', name: '정 상무', av: '정', cls: 'av-exec', text: '…죄송합니다.', time: '09:56' },
-        { who: 'other', name: '김 부회장', av: '김', cls: 'av-exec', text: '정 상무, 조심하시죠.', time: '10:01' }
-      ]
     }
   ];
   CHATS.forEach((c) => { if (c.unread === undefined) c.unread = 0; });
@@ -462,7 +449,7 @@
       return pick(WIFE_DEFAULT, 'wd');
     }
     if (/담배/.test(t)) return ['…끊겠습니다, 전무님.'];
-    return pick(OTHER_DEFAULT[chatId] || OTHER_DEFAULT.exec, 'o' + chatId);
+    return pick(OTHER_DEFAULT[chatId] || OTHER_DEFAULT.sec, 'o' + chatId);
   }
 
   /* ── 메시지 보내기 ── */
