@@ -207,7 +207,7 @@
         { who: 'other', name: '박 실장', av: '박', cls: 'av-sec', text: '단독입니다.', time: '17:54' },
         { who: 'other', name: '박 실장', av: '박', cls: 'av-sec', text: '성수동 \'무제\' 도착. 창가 자리입니다. 남성 한 분이 이십 분 전부터 함께 있습니다.', time: '19:04' },
         { who: 'him', text: '누구.', time: '19:05' },
-        { who: 'other', name: '박 실장', av: '박', cls: 'av-sec', text: '대학 동기로 확인됩니다. 명함 교환 있었습니다.', time: '19:09' },
+        { who: 'other', name: '박 실장', av: '박', cls: 'av-sec', text: '고등학교 동창으로 확인됩니다. 연락처 교환 있었습니다.', time: '19:09' },
         { who: 'him', text: '웃었어?', time: '19:10' },
         { who: 'other', name: '박 실장', av: '박', cls: 'av-sec', text: '…여섯 번입니다.', time: '19:24' },
         { who: 'him', text: '더는 보고하지 마.', time: '19:25' },
