@@ -78,6 +78,9 @@ ul{margin:0;padding:0;list-style:none}
   color:var(--sb);
   transition:color .3s ease;
 }
+/* 스크롤바는 화면 안에서 보이지 않게 (데스크톱 크롬 대응) */
+.screen *{scrollbar-width:none;-ms-overflow-style:none}
+.screen *::-webkit-scrollbar{width:0;height:0;display:none}
 .screen[data-tone="onlight"]{color:#15171a}
 
 .punch{

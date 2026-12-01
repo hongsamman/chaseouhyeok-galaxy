@@ -310,6 +310,11 @@
     return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
 
+  const toMin = (t) => {
+    const [h, m] = String(t || '0:0').split(':').map(Number);
+    return h * 60 + m;
+  };
+
   function renderMessages(chat) {
     const body = $('#chatBody');
     let prev = null;
@@ -318,8 +323,8 @@
       if (m.div) { prev = null; }
       else {
         const key = m.who === 'him' ? 'him' : (m.name || chat.name);
-        cont = prev === key;
-        prev = key;
+        cont = !!prev && prev.key === key && Math.abs(toMin(m.time) - prev.min) <= 2;
+        prev = { key, min: toMin(m.time) };
       }
       return bubbleHTML(m, chat, cont);
     }).join('');
@@ -450,7 +455,8 @@
     const key = (x) => (x.who === 'him' ? 'him' : (x.name || currentChat.name));
     const msgs = currentChat.messages;
     const prevMsg = msgs.length >= 2 ? msgs[msgs.length - 2] : null;
-    const cont = !!(last && prevMsg && !prevMsg.div && key(m) === key(prevMsg));
+    const cont = !!(last && prevMsg && !prevMsg.div && key(m) === key(prevMsg)
+      && Math.abs(toMin(m.time) - toMin(prevMsg.time)) <= 2);
     body.insertAdjacentHTML('beforeend', bubbleHTML(m, currentChat, cont));
     scrollChat();
   }
